@@ -1,0 +1,42 @@
+.navbar-ml {
+  background-color: #fff159; /* Amarillo Mercado Libre */
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.navbar-logo {
+  width: 120px;
+}
+
+.nav-text {
+  font-size: 0.95rem;
+  color: #333 !important;
+  transition: color 0.3s ease;
+}
+
+.nav-text:hover {
+  color: #1259c3 !important; /* Azul Mercado Libre */
+}
+
+.btn-outline-dark {
+  border-radius: 20px;
+  border: 1px solid #333;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-dark:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+.navbar-toggler {
+  filter: invert(1);
+}
+
+@media (max-width: 992px) {
+  .navbar-ml {
+    padding: 0.5rem 1rem;
+  }
+  .nav-item {
+    margin: 0.4rem 0;
+  }
+}

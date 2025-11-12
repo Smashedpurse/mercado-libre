@@ -1,0 +1,43 @@
+.search-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #fff;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
+}
+
+.search-bar:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.search-input::placeholder {
+  color: #999;
+}
+
+.search-button {
+  background-color: #fff159; /* Amarillo Mercado Libre */
+  border: none;
+  padding: 0 18px;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search-button:hover {
+  background-color: #ffe600; /* tono más brillante */
+}
+
+@media (max-width: 576px) {
+  .search-bar {
+    max-width: 90%;
+  }
+
+  .search-input {
+    font-size: 0.95rem;
+  }
+}
